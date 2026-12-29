@@ -442,3 +442,13 @@ class RedsysRefund(Workflow, ModelSQL, ModelView):
         else:
             Refund.succeed((self,))
         return self
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.state:
+            field = type(self).state
+            parts.append(field.translated().__get__(self, type(self)))
+        if self.reason:
+            field = type(self).reason
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
