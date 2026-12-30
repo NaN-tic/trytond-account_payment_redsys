@@ -233,3 +233,11 @@ msgstr "Redsys"
 msgctxt "view:account.payment:"
 msgid "UUID:"
 msgstr "UUID:"
+
+msgctxt "model:account.payment.redsys.account,string:"
+msgid "Account Payment Redsys Account"
+msgstr "Cuenta Redsys"
+
+msgctxt "model:account.payment.redsys.refund,string:"
+msgid "Account Payment Redsys Refund"
+msgstr "Reembolso de Redsys"
